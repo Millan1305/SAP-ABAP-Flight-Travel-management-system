@@ -1,4 +1,4 @@
-# SAP RAP Travel Management Application
+# SAP Travel Management Application
 
 ## Overview
 
@@ -95,6 +95,6 @@ _ _ _ _
 
 ## Author
 
-Barsharani Behera
+Millan Kumar Behera
 
 SAP ABAP Developer | RAP | SAP Fiori | CDS Views | SAP HANA
